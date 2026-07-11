@@ -1,0 +1,678 @@
+/* ========================================
+   GLOBAL
+======================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+/* ========================================
+   NAVBAR
+======================================== */
+
+.navbar{
+
+    height:70px;
+
+    background:linear-gradient(90deg,#0d6efd,#3f8cff);
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+    z-index:999;
+
+}
+
+.navbar-brand{
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.navbar img{
+
+    object-fit:cover;
+
+}
+
+/* ========================================
+   SIDEBAR
+======================================== */
+
+.sidebar{
+
+    position:fixed;
+
+    top:70px;
+
+    left:0;
+
+    width:260px;
+
+    height:100vh;
+
+    background:linear-gradient(180deg,#0d6efd,#0052cc);
+
+    color:white;
+
+    padding-top:30px;
+
+    box-shadow:5px 0 20px rgba(0,0,0,.15);
+
+}
+
+.sidebar h3{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    font-weight:bold;
+
+}
+
+.sidebar a{
+
+    display:block;
+
+    color:white;
+
+    padding:15px 25px;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.sidebar a i{
+
+    margin-right:12px;
+
+}
+
+.sidebar a:hover{
+
+    background:rgba(255,255,255,.18);
+
+    padding-left:35px;
+
+}
+
+.sidebar a.active{
+
+    background:white;
+
+    color:#0d6efd;
+
+    border-radius:0 40px 40px 0;
+
+    font-weight:600;
+
+}
+
+/* ========================================
+   CONTENT
+======================================== */
+
+.content{
+
+    margin-left:260px;
+
+    margin-top:70px;
+
+    padding:35px;
+
+}
+
+/* ========================================
+   BANNER
+======================================== */
+
+.banner{
+    background: linear-gradient(135deg,#2563eb,#4f8dfd);
+    border-radius:20px;
+    padding:35px;
+    color:white;
+    margin-bottom:30px;
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+    overflow:hidden;
+    position:relative;
+}
+
+.banner h2{
+    font-size:38px;
+    font-weight:700;
+}
+
+.banner p{
+    font-size:17px;
+    opacity:.95;
+    line-height:30px;
+}
+
+.banner img{
+    width:320px;
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+/* ========================================
+   CARD STATISTIK
+======================================== */
+
+.stat-card{
+
+    border:none;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.10);
+
+    transition:.35s;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.stat-card .card-body{
+
+    padding:30px;
+
+}
+
+.stat-card i{
+
+    font-size:45px;
+
+    color:#0d6efd;
+
+}
+
+.stat-card h2{
+
+    font-weight:bold;
+
+    margin-top:15px;
+
+}
+
+.card-header{
+
+    background:#0d6efd;
+
+    color:white;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+table{
+
+    font-size:15px;
+
+}
+
+.table thead{
+
+    background:#0d6efd;
+
+    color:white;
+
+}
+
+.badge{
+
+    padding:8px 15px;
+
+    font-size:13px;
+
+}
+
+footer{
+
+    margin-top:40px;
+
+    text-align:center;
+
+    color:#777;
+
+}
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#0d6efd;
+
+    border-radius:20px;
+
+}
+
+@media(max-width:991px){
+
+.sidebar{
+
+width:100%;
+
+height:auto;
+
+position:relative;
+
+top:0;
+
+}
+
+.content{
+
+margin-left:0;
+
+margin-top:20px;
+
+}
+
+}
+
+.stat-card{
+
+    border:none;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    transition:.3s;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.08);
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 25px 45px rgba(0,0,0,.15);
+
+}
+
+.stat-card .card-body{
+
+    padding:30px;
+
+}
+
+.stat-card i{
+
+    font-size:45px;
+
+    color:#2563eb;
+
+}
+
+.stat-card h2{
+
+    font-size:38px;
+
+    font-weight:700;
+
+}
+
+.stat-card h5{
+
+    color:#666;
+
+}
+
+/*======================================
+SIDEBAR FOOTER
+=======================================*/
+
+.sidebar small{
+
+    color:white;
+
+    opacity:.8;
+
+}
+
+.sidebar img{
+
+    border:4px solid rgba(255,255,255,.3);
+
+}
+
+.sidebar hr{
+
+    opacity:.2;
+
+}
+
+/* =======================================
+SEARCH BOX
+======================================= */
+
+.input-group{
+
+    width:350px;
+
+}
+
+.input-group-text{
+
+    border-radius:30px 0 0 30px;
+
+}
+
+/* Hanya untuk search box */
+.input-group .form-control{
+
+    border-radius:0 30px 30px 0;
+
+}
+
+/* =======================================
+NAVBAR DROPDOWN
+======================================= */
+
+.dropdown-menu{
+
+    border:none;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+.dropdown-item{
+
+    padding:10px 20px;
+
+}
+
+.dropdown-item:hover{
+
+    background:#0d6efd;
+
+    color:white;
+
+}
+
+/* ==========================
+   QUICK STATS
+========================== */
+
+.stat-card{
+
+    text-align:center;
+
+}
+
+.stat-card i{
+
+    font-size:50px;
+
+    color:#0d6efd;
+
+}
+
+.stat-card h5{
+
+    color:#666;
+
+}
+
+.stat-card h2{
+
+    font-weight:bold;
+
+}
+
+/* =====================================
+QUICK ACTION
+===================================== */
+
+.btn{
+
+    border-radius:15px;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.btn{
+
+    border-radius:18px;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-5px);
+
+}
+/* =====================================
+PROGRESS
+===================================== */
+
+.progress{
+
+    height:22px;
+
+    border-radius:20px;
+
+}
+
+.progress-bar{
+
+    font-weight:bold;
+
+}
+
+/* =====================================
+INFO CARD
+===================================== */
+
+.card-body p{
+
+    font-size:16px;
+
+    margin-bottom:18px;
+
+}
+/* =====================================
+LOGIN
+===================================== */
+
+.login-page{
+
+background:linear-gradient(135deg,#2563eb,#4f8dfd);
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.login-box{
+
+width:420px;
+
+background:white;
+
+padding:40px;
+
+border-radius:20px;
+
+box-shadow:0 20px 40px rgba(0,0,0,.2);
+
+animation:fadeIn .7s;
+
+}
+
+.login-box img{
+
+width:90px;
+
+}
+
+.login-box input{
+
+height:50px;
+
+border-radius:12px;
+
+}
+
+.login-box button{
+
+height:50px;
+
+border-radius:12px;
+
+font-weight:bold;
+
+}
+
+/* =======================================
+FORM
+======================================= */
+
+.card-form{
+
+    max-width:700px;
+    margin:auto;
+
+}
+
+.card-form .form-control{
+
+    border-radius:12px;
+    height:48px;
+
+}
+
+.card-form textarea.form-control{
+
+    height:120px;
+
+}
+
+.card-form .btn{
+
+    border-radius:12px;
+    padding:10px 25px;
+
+}
+
+/* =====================================
+DATA KAMAR
+===================================== */
+
+.table{
+
+    font-size:16px;
+
+}
+
+.table td,
+.table th{
+
+    vertical-align:middle;
+
+    padding:12px;
+
+}
+
+.table .btn{
+
+    width:40px;
+    height:40px;
+
+    padding:0;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:10px;
+
+}
+
+.table .btn i{
+
+    font-size:16px;
+
+}
+
+.badge{
+
+    font-size:13px;
+
+    padding:6px 12px;
+
+}
+
+.btn-success.mb-3{
+
+    padding:10px 18px;
+
+    font-size:16px;
+
+}
